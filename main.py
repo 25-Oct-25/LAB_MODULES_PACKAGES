@@ -27,3 +27,4 @@ librarian.add_book(library,title_name, auther_name,isbn_number)
 
 librarian.display_books(library)
 
+librarian.check_out_book(library, '9780316769174')
