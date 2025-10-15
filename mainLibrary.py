@@ -17,27 +17,26 @@ Choose an option :
 4. Check out a book
 5. Return a book
 6. Exit
-Enter Your choice : 
-"""
+Enter Your choice : """
 while True:
     choice=int(input(menu))
     if choice == 1 :
         librarian.display_books(library)
-    if choice == 2 :
+    elif choice == 2 :
         title1=input("Please Enter the title of the book : ")
         author=input("Please Enter the Author of the book : ")
         isbn=input("Please Enter the ISBN of the book : ")
         librarian.add_book(library,title1,author,isbn)
-    if choice == 3:
+    elif choice == 3:
         isbn=input("Please Enter the ISBN of the book you want to remove : ")
         librarian.remove_book(library,isbn)
-    if choice == 4:
+    elif choice == 4:
         isbn=input("Please Enter the ISBN of the book you want to check out : ")
         librarian.check_out_book(library,isbn)
-    if choice == 5:
+    elif choice == 5:
         isbn=input("Please Enter the ISBN of the book you want to return : ")
         librarian.return_book(library,isbn)
-    if choice == 6 :
+    elif choice == 6 :
         break
     else:
         print("Invalid choice , please try again")
